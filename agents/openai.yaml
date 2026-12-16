@@ -1,0 +1,4 @@
+interface:
+  display_name: "한글 양식 편집"
+  short_description: "한글 COM으로 본문과 표를 편집하고 별도 저장 및 PDF 출력을 검증합니다"
+  default_prompt: "Use $hancom-hwp to edit this form, reopen the copy and verify its PDF."

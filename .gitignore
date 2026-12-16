@@ -1,0 +1,7 @@
+*.hwp
+*.hwpx
+*.pdf
+__pycache__/
+*.json
+!examples/cells.json
+.venv/
